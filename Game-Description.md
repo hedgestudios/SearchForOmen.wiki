@@ -1,0 +1,1 @@
+The game centers around Big Momma hedgehog sailing at sea, when in the midst of a storm one of her baby hedgehogs, Omen, flies off the side of the ship into the stormy seas. Big Momma is forced to travel the seas in search of her lost hedgehog, exploring islands, and interacting with NPCs to uncover clues about her son’s whereabouts.
